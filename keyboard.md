@@ -1,4 +1,7 @@
+[HttpGet]
+[Route("keyboard")]
+public dynamic GetKakao()
 {
-  "type" : "buttons",
-  "buttons" : ["선택 1", "선택 2", "선택 3"]
-}
+    var result = new { type = "buttons", buttons = new List<string>() { "선택1", "선택2", "선택3" } };
+    return result;
+}     
